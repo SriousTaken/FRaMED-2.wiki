@@ -1,5 +1,5 @@
-To use the editor the following the frames are needed:
+To use the editor in **Eclipse Neon** the following frameworks are needed:
 
 <ul>
-<li>Graphiti</li>
-<li>FeatureIDE3.3.1</li>
+<li>Graphiti (http://download.eclipse.org/graphiti/updates/0.14.0)</li>
+<li>FeatureIDE3.3.2 (from the eclipse market place)</li>
